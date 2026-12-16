@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [The Intercept Article API](#the-intercept-article-api) | `/v2/theintercept/article` | 1 | Read one The Intercept story |
-| [The Intercept Search API](#the-intercept-search-api) | `/v2/theintercept/search` | 1 | List The Intercept stories from the front page or a keyword. |
+| [The Intercept Article API](#the-intercept-article-api) | `/v2/theintercept/article` | 100 | Read one The Intercept story |
+| [The Intercept Search API](#the-intercept-search-api) | `/v2/theintercept/search` | 100 | List The Intercept stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one The Intercept story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/theintercept/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/theintercept/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -154,7 +154,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List The Intercept stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/theintercept/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/theintercept/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -308,7 +308,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/theintercept/article` **1**, `/v2/theintercept/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/theintercept/article` **100**, `/v2/theintercept/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the The Intercept API return?
 
